@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo:*)",
+      "Bash(export PATH=\"/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v11.8/bin:$PATH\")",
+      "Bash(.venv/Scripts/python:*)",
+      "Bash(powershell:*)",
+      "Bash(.venv/Scripts/pip install:*)",
+      "Bash(.venv/Scripts/pip index:*)",
+      "Bash(find:*)",
+      "Bash(python:*)",
+      "Bash(cmd.exe /c \"\"\"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\\\\VC\\\\Auxiliary\\\\Build\\\\vcvars64.bat\"\" && where cl.exe\")"
+    ]
+  }
+}

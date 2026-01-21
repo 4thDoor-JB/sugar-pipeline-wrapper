@@ -1,0 +1,82 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.tox/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+.conda/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output/
+checkpoints/
+*.ply
+*.pth
+*.pt
+colmap_output/
+!examples/
+
+# Large model files
+*.ckpt
+wandb/
+
+# Large mesh/data files
+*.obj
+*.fbx
+*.glb
+*.gltf
+colmap.zip
+golf_sony_4.ply
+
+# COLMAP binaries and data
+colmap/
+output_subset/colmap/database.db
+
+# Test outputs
+test_output/
+output_subset/training/
+
+# Big photosets (download separately)
+big_photoset_subset/
+feet_ball_clubhead/
+
+# CUDA build artifacts
+*.pyd
+*.lib
+*.dll
+*.whl
+
+# Windows artifacts
+nul
+
+# Large mesh exports
+*.abc
+
+# Big photosets
+big_photoset/
